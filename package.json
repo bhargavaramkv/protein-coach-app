@@ -1,0 +1,18 @@
+{
+  "name": "protein-coach-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Protein Coach web app: log meals in plain words or photos; Claude replies. Data stays in a private repo.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "check": "tsc --noEmit && vitest run && vite build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
